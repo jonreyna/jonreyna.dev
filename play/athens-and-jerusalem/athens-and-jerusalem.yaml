@@ -377,7 +377,7 @@ links:
       Among Cleanthes' works Diogenes lists "Interpretations of Heraclitus, four books"
       (VII.174).
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: hicks}
   - id: L02
     thread: logos
     from: stoics
@@ -397,7 +397,7 @@ links:
       Stoic theory of the immanent Logos as the power or Law binding the opposites in the
       universe."
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: yonge}
   - id: L03
     thread: logos
     from: torah
@@ -414,7 +414,7 @@ links:
       url: https://ebible.org/eng-Brenton/GEN01.htm
     note: The prologue opens with the first words of Genesis, with the Word as the agent of creation.
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: web}
   - id: L04
     thread: logos
     from: philo
@@ -428,7 +428,7 @@ links:
       Whether John knew Philo, or drew on the same Jewish speculation about the Word and
       Wisdom (or on the Targums' *Memra*), is argued.
     located: scholarship
-    checked: null
+    checked: {on: 2026-11-28, edition: "Dodd 1953; Boyarin 2001"}
   - id: L05
     thread: logos
     from: heraclitus
@@ -445,7 +445,7 @@ links:
       "with *logos*," which can mean reason or the Word (A. W. F. Blunt, *The Apologies of
       Justin Martyr*, Cambridge, 1911, 46.3).
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: anf}
   - id: L06
     thread: logos
     from: stoics
@@ -463,7 +463,7 @@ links:
       Stoics were admirable in their moral teaching "on account of the seed of reason [the
       Logos] implanted in every race of men." Chapter numbers differ between editions.
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: anf}
   - id: L07
     thread: logos
     from: stoics
@@ -477,7 +477,7 @@ links:
     source: anf
     url: https://www.newadvent.org/fathers/0301.htm
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: anf}
   - id: L08
     thread: logos
     from: john
@@ -491,7 +491,7 @@ links:
     source: npnf1
     url: https://www.newadvent.org/fathers/110107.htm
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: npnf1}
   - id: L09
     thread: logos
     from: plotinus
@@ -506,7 +506,7 @@ links:
       manuscripts read "Platonis"). Which books he read, Plotinus's, Porphyry's or both, is
       argued.
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: npnf1}
 
   # ================= The Good beyond being =================
   - id: L10
@@ -526,7 +526,7 @@ links:
       *De praemiis* 40 says it again: "better than good, and more ancient than the unit, and
       more simple than one."
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: yonge}
   - id: L11
     thread: good
     from: plato
@@ -540,7 +540,7 @@ links:
     url: https://www.tertullian.org/fathers/eusebius_pe_11_book11.htm
     note: Fragment 16 in des Places's Budé edition (fr. 25 in Leemans).
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: gifford}
   - id: L12
     thread: good
     from: plato
@@ -554,7 +554,7 @@ links:
     source: mackenna_enn
     url: https://classics.mit.edu/Plotinus/enneads.5.fifth.html
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: mackenna_enn}
   - id: L13
     thread: good
     from: numenius
@@ -571,7 +571,7 @@ links:
       Plotinus and Numenius*. In chapter 14, Porphyry says Numenius was among the authors
       read aloud in Plotinus's seminars.
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: mackenna}
   - id: L14
     thread: good
     from: plotinus
@@ -584,7 +584,7 @@ links:
     source: mackenna
     url: https://en.wikisource.org/wiki/Life_of_Plotinus
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: mackenna}
   - id: L15
     thread: good
     from: porphyry
@@ -597,7 +597,7 @@ links:
       Hadot argued that Victorinus's writings against Arius rest on Porphyry's metaphysics;
       others give more weight to Plotinus.
     located: scholarship
-    checked: null
+    checked: {on: 2026-11-28, edition: "Hadot 1968"}
   - id: L16
     thread: good
     from: victorinus
@@ -611,7 +611,7 @@ links:
     source: npnf1
     url: https://www.newadvent.org/fathers/110108.htm
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: npnf1}
 
   # ================= He who is =================
   - id: L17
@@ -631,7 +631,7 @@ links:
       url: https://ebible.org/eng-Brenton/EXO03.htm
     note: 'In *De mutatione nominum* 11 he glosses the name as "It is my nature to be, not to be described by name."'
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: yonge}
   - id: L18
     thread: being
     from: torah
@@ -644,7 +644,7 @@ links:
     source: npnf1
     url: https://www.newadvent.org/fathers/110107.htm
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: npnf1}
   - id: L19
     thread: being
     from: plato
@@ -662,7 +662,7 @@ links:
       assent to the opinion that Plato was not ignorant of those writings." The same
       chapter is link L55 on the thread "Who taught whom."
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: npnf1}
 
   # ================= One God, unlike us =================
   - id: L20
@@ -684,7 +684,7 @@ links:
         the earth and that which comes out of it, he who gives breath to its people.
       url: https://ebible.org/eng-web/ISA42.htm
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: web}
   - id: L21
     thread: onegod
     from: wisdom
@@ -705,7 +705,7 @@ links:
     scholarship:
       - "Joseph A. Fitzmyer, *Romans* (Anchor Bible 33, 1993)"
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: web}
   - id: L22
     thread: onegod
     from: stoics
@@ -721,7 +721,7 @@ links:
       source: mair
       url: https://www.theoi.com/Text/AratusPhaenomena.html
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: web}
   - id: L23
     thread: onegod
     from: xenophanes
@@ -738,7 +738,7 @@ links:
       and Kranz give Clement as the source of these lines; VII.4 has the Ethiopians and
       Thracians who draw their gods like themselves.
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: anf}
   - id: L24
     thread: onegod
     from: paul
@@ -754,7 +754,7 @@ links:
       In the same paragraph he quotes Acts 17:28, "in You we live, and move, and have our
       being," and Romans 1:21–22, about the Platonists.
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: npnf1}
 
   # ================= Creation from nothing =================
   - id: L25
@@ -776,7 +776,7 @@ links:
       first extant work in Greek dealing with the interpretation of the creation story in
       Genesis."
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: yonge}
   - id: L26
     thread: creation
     from: plato
@@ -799,7 +799,7 @@ links:
       "thorough familiarity with Plato by his citations of the dialogues, especially the
       *Timaeus*."
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: yonge}
   - id: L27
     thread: creation
     from: plato
@@ -813,7 +813,7 @@ links:
     url: https://www.newadvent.org/fathers/0126.htm
     note: In chapter 59 Justin says Plato borrowed this from Moses (link L46).
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: anf}
   - id: L28
     thread: creation
     from: plato
@@ -830,7 +830,7 @@ links:
       - "Gerhard May, *Creatio ex nihilo* (Edinburgh, 1994; German 1978)"
     note: May reads Theophilus and Tatian as the first clear statements of *creatio ex nihilo*.
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: anf}
   - id: L29
     thread: creation
     from: maccabees2
@@ -847,7 +847,7 @@ links:
       quote: God made them not of things that were.
       url: https://ebible.org/eng-web/2MA07.htm
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: anf}
   - id: L30
     thread: creation
     from: plato
@@ -863,7 +863,7 @@ links:
       He keeps a formless matter but makes it created, and *City of God* XI.4 argues that
       the world is not "without beginning."
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: npnf1}
 
   # ================= Soul and resurrection =================
   - id: L31
@@ -881,7 +881,7 @@ links:
       - "David Winston, *The Wisdom of Solomon* (Anchor Bible 43, 1979)"
     note: 'In 8:19–20: "I was a clever child, and received a good soul. Or rather, being good, I came into an undefiled body."'
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: web}
   - id: L32
     thread: soul
     from: plato
@@ -896,7 +896,7 @@ links:
     url: https://www.newadvent.org/fathers/01281.htm
     note: The old man by the sea argues that the soul is not immortal by its own nature (chapter 5).
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: anf}
   - id: L33
     thread: soul
     from: stoics
@@ -911,7 +911,7 @@ links:
     url: https://www.newadvent.org/fathers/0310.htm
     note: 'ANF titles the chapter "Probable View of the Stoics, that the Soul Has a Corporeal Nature."'
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: anf}
   - id: L34
     thread: soul
     from: plato
@@ -935,7 +935,7 @@ links:
       for in the sixth century.
     note: The sixth-century condemnations (543 and 553) fall outside this plate.
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: anf}
   - id: L35
     thread: soul
     from: maccabees2
@@ -955,7 +955,7 @@ links:
       Not in the *Ante-Nicene Fathers*; translated in Rowan A. Greer, *Origen* (Paulist,
       1979). Eleazar appears at chapter 22 and the mother with her seven sons at 23–27.
     located: paraphrase
-    checked: null
+    checked: {on: 2026-11-28, edition: "Greer 1979; web"}
   - id: L36
     thread: soul
     from: porphyry
@@ -967,7 +967,7 @@ links:
     url: https://www.newadvent.org/fathers/120110.htm
     note: '*City of God* XXII.26: "Porphyry tells us that the soul, in order to be blessed, must escape connection with every kind of body."'
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: npnf1}
   - id: L37
     thread: soul
     from: plato
@@ -980,7 +980,7 @@ links:
     source: npnf1
     url: https://www.newadvent.org/fathers/120122.htm
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: npnf1}
 
   # ================= The law written on the heart =================
   - id: L38
@@ -998,7 +998,7 @@ links:
     compare:
       cite: Heraclitus, DK 22 B114 ("all human laws are nourished by one, the divine")
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: hicks}
   - id: L39
     thread: law
     from: stoics
@@ -1015,7 +1015,7 @@ links:
       In *De legibus* I.18–19 Cicero gives a parallel Stoic definition of law as "the
       highest reason, implanted in nature."
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: anf}
   - id: L40
     thread: law
     from: jeremiah
@@ -1033,7 +1033,7 @@ links:
       url: https://ebible.org/eng-web/JER31.htm
     note: 2 Corinthians 3:6 goes on to "a new covenant."
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: web}
   - id: L41
     thread: law
     from: stoics
@@ -1050,7 +1050,7 @@ links:
       - "Troels Engberg-Pedersen, *Paul and the Stoics* (Edinburgh, 2000)"
     note: Whether "by nature" draws on Stoic natural law, or on Jeremiah alone, is argued.
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: web}
   - id: L42
     thread: law
     from: jeremiah
@@ -1065,7 +1065,7 @@ links:
     url: https://www.newadvent.org/fathers/01282.htm
     note: 'Justin reads it as "a final law," which he says is Christ.'
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: anf}
   - id: L43
     thread: law
     from: cicero
@@ -1079,7 +1079,7 @@ links:
     url: https://www.newadvent.org/fathers/07016.htm
     note: Editors of *De re publica* print III.33 from this quotation.
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: anf}
   - id: L44
     thread: law
     from: paul
@@ -1092,7 +1092,7 @@ links:
     source: npnf1
     url: https://www.newadvent.org/fathers/110102.htm
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: npnf1}
 
   # ================= Who taught whom =================
   - id: L45
@@ -1112,7 +1112,7 @@ links:
       specialibus legibus* IV.61: "some of the lawgivers among the Greeks, having
       transcribed some of the laws from the two tables of Moses."
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: yonge}
   - id: L46
     thread: priority
     from: torah
@@ -1130,7 +1130,7 @@ links:
       philosophers and poets "have received such suggestions from the prophets," "and
       hence there seem to be seeds of truth among all men."
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: anf}
   - id: L47
     thread: priority
     from: torah
@@ -1147,7 +1147,7 @@ links:
       XI.10.14, fr. 8 des Places). Origen (*Against Celsus* IV.51) says Numenius "in many
       of his works quotes from the writings of Moses and the prophets."
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: gifford}
   - id: L48
     thread: priority
     from: numenius
@@ -1164,7 +1164,7 @@ links:
       for the Greek philosophers. I.5 calls philosophy "a kind of preparatory training to
       those who attain to faith."
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: anf}
   - id: L49
     thread: priority
     from: plato
@@ -1182,7 +1182,7 @@ links:
       Plato" beside Scripture, saying they are "stated much better among the Greeks";
       VI.15–16 on humility and the camel and the needle.
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: anf}
   - id: L50
     thread: priority
     from: celsus
@@ -1196,7 +1196,7 @@ links:
     source: anf
     url: https://www.newadvent.org/fathers/04167.htm
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: anf}
   - id: L51
     thread: priority
     from: origen
@@ -1214,7 +1214,7 @@ links:
       of Numenius and Cronius," and others. Eusebius says Porphyry "plainly utters a
       falsehood" elsewhere in the passage.
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: npnf2}
   - id: L52
     thread: priority
     from: plato
@@ -1231,7 +1231,7 @@ links:
       philosophy and vain deceit." Elsewhere he cites Zeno and Cleanthes with approval
       (L07, L33).
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: anf}
   - id: L53
     thread: priority
     from: cicero
@@ -1243,7 +1243,7 @@ links:
     url: https://www.newadvent.org/fathers/3001022.htm
     note: The judge's words in Jerome's dream.
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: npnf2}
   - id: L54
     thread: priority
     from: torah
@@ -1265,7 +1265,7 @@ links:
       in his *Letter to Gregory* 2: "by spoiling the Egyptians, they might have material for
       the preparation of the things which pertained to the service of God."
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: npnf1}
   - id: L55
     thread: priority
     from: plato
@@ -1285,4 +1285,4 @@ links:
       interpreter." In *Retractationes* II.4 he corrects the *De doctrina* passage itself,
       saying his memory had betrayed him about Ambrose.
     located: passage
-    checked: null
+    checked: {on: 2026-11-28, edition: npnf1}
