@@ -9,8 +9,8 @@ import (
 	"github.com/jonreyna/jonreyna.dev/tools/atlas/internal/plate"
 )
 
-// errNoRoom marks a later knot drawn too close to its earlier one for a branch.
-var errNoRoom = errors.New("no room for a branch")
+// errNoRoomForABranch marks a later knot drawn too close to its earlier one for a branch.
+var errNoRoomForABranch = errors.New("no room for a branch")
 
 // extraBendPerLane widens a cross-lane branch's sweep per lane crossed, so links
 // arriving from different lanes fan into a hub instead of dropping in one column.
@@ -46,7 +46,7 @@ func buildCarriers(p *plate.Plate, spots []knotSpot, o *Options) ([]*carrier, er
 		left := spots[t].x - o.halfKnot()
 
 		if left-o.Bend < c.x0 {
-			return nil, fmt.Errorf("link %s: %w: %s is drawn too close to %s", l.ID, errNoRoom, l.To, l.From)
+			return nil, fmt.Errorf("link %s: %w: %s is drawn too close to %s", l.ID, errNoRoomForABranch, l.To, l.From)
 		}
 
 		c.targets = append(c.targets, carrierTarget{link: l, spot: t, branchX: left - o.Bend, left: left})

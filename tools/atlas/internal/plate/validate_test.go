@@ -93,7 +93,7 @@ func TestParse(t *testing.T) {
 		yaml string
 		want string
 	}{
-		{name: "empty", yaml: "", want: "empty plate"},
+		{name: "empty", yaml: "", want: "empty"},
 		{name: "unknown field", yaml: "plate: x\nshade: red\n", want: "field shade not found"},
 	}
 

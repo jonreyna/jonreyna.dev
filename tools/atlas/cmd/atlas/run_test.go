@@ -27,7 +27,7 @@ func TestRun(t *testing.T) {
 			wantOut: "validated minimal.yaml: 4 people, 2 threads, 4 links (1 unchecked)"},
 		{name: "validate requiring checks", args: func(string) []string {
 			return []string{"validate", "-require-checked", plateFile}
-		}, wantErr: errPlate},
+		}, wantErr: errPlateHasProblems},
 		{name: "build without outputs", args: func(string) []string { return []string{"build", plateFile} },
 			wantErr: errUsage},
 		{name: "build", args: func(dir string) []string {

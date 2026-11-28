@@ -10,7 +10,7 @@ import (
 )
 
 // ErrEmpty is returned by [Parse] for a file with no plate in it.
-var ErrEmpty = errors.New("empty plate")
+var ErrEmpty = errors.New("empty")
 
 // Plate is one woven chart and everything drawn on it.
 type Plate struct {

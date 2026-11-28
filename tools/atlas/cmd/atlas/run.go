@@ -30,10 +30,10 @@ const (
 var (
 	// errUsage marks errors in the command line, which exit with exitUsage.
 	errUsage = errors.New("usage")
-	// errPlate marks a plate with problems, which run has listed on stderr.
-	errPlate = errors.New("the plate has problems")
-	// errCrossings marks a layout over the -max-crossings budget.
-	errCrossings = errors.New("too many crossings")
+	// errPlateHasProblems marks a plate with problems, which run has listed on stderr.
+	errPlateHasProblems = errors.New("plate has problems")
+	// errTooManyCrossings marks a layout over the -max-crossings budget.
+	errTooManyCrossings = errors.New("too many crossings")
 )
 
 // run dispatches to the validate or build command.
@@ -113,7 +113,8 @@ func build(args []string, stdout, stderr io.Writer) error {
 	}
 
 	if *maxCrossings >= 0 && l.Crossings > *maxCrossings {
-		return fmt.Errorf("lay out %s: %w: %d, more than the %d allowed", path, errCrossings, l.Crossings, *maxCrossings)
+		return fmt.Errorf("lay out %s: %w: %d, more than the %d allowed",
+			path, errTooManyCrossings, l.Crossings, *maxCrossings)
 	}
 
 	var markup, rules bytes.Buffer
@@ -173,7 +174,7 @@ func load(path string, requireChecked bool, stderr io.Writer) (*plate.Plate, err
 	}
 
 	if len(issues) > 0 {
-		return nil, fmt.Errorf("%s: %w (%d)", path, errPlate, len(issues))
+		return nil, fmt.Errorf("%s: %w (%d)", path, errPlateHasProblems, len(issues))
 	}
 
 	return p, nil

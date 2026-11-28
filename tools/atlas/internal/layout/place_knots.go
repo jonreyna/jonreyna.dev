@@ -17,8 +17,8 @@ const bisectSteps = 60
 // half halves a length.
 const half = 0.5
 
-// errTooNarrow marks a chart too narrow for its knots' labels.
-var errTooNarrow = errors.New("the chart is too narrow")
+// errChartTooNarrow marks a chart too narrow for its knots' labels.
+var errChartTooNarrow = errors.New("chart too narrow")
 
 // placeKnots gives every knot its x and returns the knots, in the plate's order, and
 // the time scale through them. It fails if the knots don't fit the width even with
@@ -46,7 +46,7 @@ func placeKnots(p *plate.Plate, o *Options) ([]knotSpot, *timeScale, error) {
 	span := [2]float64{float64(p.Span[0]), float64(p.Span[1])}
 
 	if end := spread(byYear, span, left, 0); end > right {
-		return nil, nil, fmt.Errorf("%w: knots need a width of %.0f, not %.0f", errTooNarrow, end+o.Right, o.Width)
+		return nil, nil, fmt.Errorf("%w: knots need a width of %.0f, not %.0f", errChartTooNarrow, end+o.Right, o.Width)
 	}
 
 	lo, hi := 0.0, (right-left)/(span[1]-span[0])
