@@ -6,6 +6,10 @@ kind: page
 
 Thirteen years of distributed systems, most of them keeping large fleets of infrastructure in their intended state. These are the pieces I would point to first, newest first; the [résumé](/resume) has every role.
 
+<h2 id="open-source">Open source, 2026</h2>
+
+<p class="work"><span class="t">bgpsieve</span>, <span class="m">2026.</span> A Go port of <a href="https://github.com/snar/bgpq3">bgpq3</a>, Alexandre Snarskii’s tool that builds router filters for Cisco, Juniper, Nokia, Huawei, BIRD and OpenBGPD from Internet Routing Registry data. It comes as a library with no third-party dependencies, a drop-in replacement for the bgpq3 command and an HTTP service. To prove the port, I built the C original and tested against it: on 200 test cases and 6 live queries the Go command agrees with it, byte for byte except for JSON, which is compared as data. The <a href="https://github.com/jonreyna/bgpsieve">source is on GitHub</a>, and a <a href="https://bgpsieve.jonreyna.dev">public demo</a> runs on a five-node Raspberry Pi cluster I manage with k3s and Flux.</p>
+
 <h2 id="equinix">Equinix, 2023–2026</h2>
 
 <p class="work"><span class="t">Fabric Super Agent skills</span>, <span class="m">2026.</span> Connection-search and inventory skills for Equinix’s AI agent, built over its MCP server. The rewrite shipped in August 2026 to the Equinix Portal, Slack and Microsoft Teams, and a recurring production error went away with it. I also hardened the LLM-as-judge harness that evaluates the agent, so that a crash or a timeout in the judge no longer counts as a wrong answer.</p>
