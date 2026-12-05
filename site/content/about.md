@@ -10,7 +10,7 @@ My university training is in computer science, mathematics and statistics, and t
 
 <h2 id="this-site">This site</h2>
 
-It will hold essays that work through what I’m learning. They borrow their apparatus from Knuth’s *The Art of Computer Programming*: numbered equations, algorithms set step by step, and rated exercises with answers at the back, because working the exercises is how I learn. Later come interactive pieces, for ideas that are easier to understand by moving them.
+It will hold essays that work through what I’m learning. They borrow their apparatus from Knuth’s *The Art of Computer Programming*: numbered equations, algorithms set step by step, and rated exercises with answers at the back, because working the exercises is how I learn. The [Play](/#play) section holds interactive charts and figures for ideas that are easier to understand by exploring them.
 
 <h2 id="contact">Contact</h2>
 
@@ -20,4 +20,4 @@ I’m looking for staff and principal roles, remote, in AI infrastructure: contr
 
 The site is static: Markdown built into HTML with [Jaspr](https://jaspr.site), a Dart web framework, and served by Cloudflare. Reading pages carry no JavaScript, and math is MathML, set when the site is built. The design takes after an old English hardback printed in red and black. The type is Alegreya and Alegreya SC, with Courier Prime for code and Libertinus Math for formulas.
 
-The writing here is licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/): reuse it with credit and a link. The code is under the MIT license.
+The writing here is licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/): reuse it with credit and a link. The [source](https://github.com/jonreyna/jonreyna.dev) is on GitHub under the MIT license.
