@@ -29,8 +29,20 @@ summary:
     Java, most of them keeping large fleets of infrastructure in their intended state:
     fabric control for exascale supercomputers, GitOps deployment to 2,317 edge
     Kubernetes clusters, and Temporal orchestration across Equinix Fabric, AWS, Google
-    Cloud and Azure. Now building infrastructure for AI inference and agents. Studied
-    computer science, mathematics and statistics.
+    Cloud and Azure. Most recently built infrastructure for AI inference and agents.
+    Studied computer science, mathematics and statistics.
+  go: >-
+    Senior Staff engineer writing Go in production since 2015, building distributed
+    systems that keep large fleets of infrastructure in their intended state: exascale
+    supercomputer fabric control at Cray, GitOps deployment to 2,317 edge Kubernetes
+    clusters at The Home Depot, and Temporal workflow orchestration and composable
+    middleware at Equinix. Studied computer science, mathematics and statistics.
+  ai-infra: >-
+    Senior Staff infrastructure engineer with 13 years building distributed systems and
+    high-speed networks in Go, C++, C and Java: fabric control for exascale
+    supercomputers, GitOps deployment and monitoring across 2,317 Kubernetes clusters,
+    and platform orchestration for private AI-inference connectivity and AI agent
+    tooling at Equinix. Studied computer science, mathematics and statistics.
 
 # Every tag a highlight or variant uses must be listed here.
 tags:
@@ -56,7 +68,7 @@ experience:
     title: Senior Staff Engineer
     location: Remote
     start: 2023-10
-    end: null
+    end: 2026-12
     highlights:
       - lead: Temporal orchestration
         text: >-
@@ -73,12 +85,12 @@ experience:
         weight: 95
       - lead: Carrier integration
         text: >-
-          Lead the direct API integration of a tier-1 international carrier into Equinix
+          Led the direct API integration of a tier-1 international carrier into Equinix
           Fabric’s last-mile connectivity, end to end: design, program-increment readouts
           and timelines, epics and stories, implementation, test plans and integration
           testing. Picked up Java with the move to Fabric and built the carrier’s MEF
           Sonata client in it (OAuth 2.0, address validation, product qualification,
-          quoting); coordinate with the carrier’s engineers.
+          quoting); coordinated with the carrier’s engineers.
         tags: [java, networking, leadership]
         weight: 85
       - lead: AI-inference connectivity
@@ -299,14 +311,18 @@ variants:
     max_pages: 1
   go:
     description: For Go roles, with Go and distributed-systems work first.
+    summary: go
     sections: [summary, skills, experience, education]
     boost: [go, distributed]
-    max_highlights: 4
+    max_highlights: 3
+    min_weight: 70
     max_pages: 2
   ai-infra:
-    description: For AI and ML infrastructure roles, with AI, HPC and networking work first.
+    description: For AI and ML infrastructure roles, with AI, HPC and fleet-scale work first.
+    summary: ai-infra
     sections: [summary, skills, experience, education]
-    boost: [ai, hpc, distributed, networking]
-    max_highlights: 4
+    boost: [ai, hpc, distributed, kubernetes]
+    max_highlights: 3
+    min_weight: 75
     show_courses: [math]
     max_pages: 2
