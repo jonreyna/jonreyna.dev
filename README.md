@@ -48,10 +48,10 @@ Every run keeps the résumé files (PDF, Word, plain text, Markdown and JSON for
 git tag resume-v2026.11.22 && git push origin resume-v2026.11.22
 ```
 
-The Cloudflare steps run once two repository secrets exist:
+The Cloudflare steps run once two secrets exist in the `production` GitHub Environment (restricted to `main`), and optionally in the `preview` environment (gated by manual reviewer approval for pull request previews):
 
 - `CLOUDFLARE_ACCOUNT_ID`: the account ID from the Cloudflare dashboard.
-- `CLOUDFLARE_API_TOKEN`: an API token made from the "Edit Cloudflare Workers" template, limited to this account.
+- `CLOUDFLARE_API_TOKEN`: an API token made from the "Edit Cloudflare Workers" template, limited to this account and zone. Keep these in environment secrets rather than repository secrets so unmerged branches cannot access them.
 
 The Worker serves the bare domain, `jonreyna.dev` (a custom domain in `wrangler.jsonc`). `www.jonreyna.dev` is set up in the Cloudflare dashboard, not in this repository: a proxied `AAAA` record for `www` pointing at the placeholder address `100::`, and a Redirect Rule matching `http*://www.jonreyna.dev/*` that sends a 301 to `https://jonreyna.dev/${2}`, keeping the query string. Requests to `www` never reach the Worker.
 
