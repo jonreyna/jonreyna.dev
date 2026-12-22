@@ -6,7 +6,7 @@ publish_to: none
 environment:
   # Jaspr 0.23.5 (stable) does not resolve on Dart 3.14 (analyzer conflict). Move to
   # Dart 3.14 with Jaspr 0.24 once it is stable.
-  sdk: '>=3.13.0 <3.14.0'
+  sdk: '3.14.5'
 
 dependencies:
   jaspr: 0.23.5

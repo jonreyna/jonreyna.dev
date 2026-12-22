@@ -62,7 +62,7 @@ jobs:
       # Jaspr 0.23.5 needs Dart 3.13 (see site/pubspec.yaml).
       - uses: dart-lang/setup-dart@cee4e449d4fea02e63936d7de06aebedcd436e91 # v1.9.0
         with:
-          sdk: 3.13.7
+          sdk: 3.14.5
 
       - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
