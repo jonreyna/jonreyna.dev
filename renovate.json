@@ -2,5 +2,17 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "config:recommended"
+  ],
+  "packageRules": [
+    {
+      "description": "Jaspr 0.23.5 needs analyzer 12, which keeps the site on Dart 3.13 (see site/pubspec.yaml). Newer releases of these need analyzer 13 or Dart 3.14. Remove this rule when the site moves to Jaspr 0.24.",
+      "matchDepNames": [
+        "build_runner",
+        "build_web_compilers",
+        "dart",
+        "test"
+      ],
+      "enabled": false
+    }
   ]
 }
